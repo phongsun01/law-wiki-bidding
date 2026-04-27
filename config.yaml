@@ -1,0 +1,40 @@
+wiki:
+  name: "Luật Đấu thầu 2023 Wiki"
+  description: "Knowledge base về Luật Đấu thầu số 22/2023/QH15"
+  topics:
+    - name: "Đấu thầu"
+      keywords: ["đấu thầu", "mua sắm công", "gói thầu", "nhà thầu"]
+    - name: "Hợp đồng"
+      keywords: ["hợp đồng", "ký kết", "thực hiện hợp đồng"]
+    - name: "Giám sát"
+      keywords: ["giám sát", "kiểm tra", "thanh tra"]
+
+entity_types:
+  - Law          # Luật
+  - Decree       # Nghị định
+  - Circular     # Thông tư
+  - Article      # Điều
+  - Concept      # Khái niệm
+  - Procedure    # Thủ tục
+  - Form         # Mẫu biểu
+
+relationship_types:
+  - contains      # Luật chứa Điều
+  - supersedes    # Thay thế
+  - amends        # Sửa đổi
+  - cites         # Trích dẫn
+  - defines       # Định nghĩa
+  - implements    # Thực thi
+  - related_to    # Liên quan
+
+discovery:
+  strategies:
+    - web_search
+    - gap_fill
+  max_sources: 5
+
+schedule:
+  ingest:
+    batch_size: 3
+  lint:
+    enabled: false
