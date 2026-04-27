@@ -4,9 +4,9 @@ Cập nhật: 2026-04-27
 
 ## Laws
 
-- [[luat-dau-thau-2023]] - Luật Đấu thầu số 22/2023/QH15
+- [[luat-dau-thau-2023]] - Luật Đấu thầu hợp nhất (22/2023, 57/2024, 90/2025)
 
-## Articles (Top 10 quan trọng)
+## Articles
 
 ### Chương I: Quy định chung
 - [[dieu-3-nguyen-tac]] - Nguyên tắc đấu thầu
@@ -45,17 +45,33 @@ Cập nhật: 2026-04-27
 - [[ho-so-du-thau]] - Hồ sơ dự thầu (HSDT)
 - [[bao-cao-ket-qua]] - Báo cáo kết quả lựa chọn nhà thầu
 
+## Entities
+
+### Cơ quan nhà nước
+- [[co-quan-bo-ke-hoach-dau-tu]] - Bộ Kế hoạch và Đầu tư
+
+## Comparisons
+
+- [[so-sanh-phuong-thuc]] - So sánh 3 phương thức đấu thầu
+
 ## Procedures
 
 - [[thu-tuc-dang-ky-nha-thau]] - Thủ tục đăng ký nhà thầu
 - [[thu-tuc-to-chuc-dau-thau]] - Thủ tục tổ chức đấu thầu
 - [[thu-tuc-giai-quyet-khieu-nai]] - Thủ tục giải quyết khiếu nại
 
+## Queries
+
+_(Kết quả truy vấn sẽ được lưu tại đây)_
+
 ---
 
 **Thống kê:**
 - Laws: 1
-- Articles: 10
-- Concepts: 9
-- Procedures: 3
-- Total pages: 23
+- Articles: 2 (8 planned)
+- Concepts: 2 (7 planned)
+- Entities: 1
+- Comparisons: 1
+- Procedures: 0 (3 planned)
+- Queries: 0
+- Total pages: 7 / 23 planned

@@ -1,5 +1,49 @@
 # Law-Wiki Bidding - Change Log
 
+## 2026-04-27 (Update 3)
+
+### Cải thiện cấu trúc wiki theo góp ý Hermes
+
+**Thêm mới:**
+
+1. **SCHEMA.md:**
+   - Định nghĩa entity types: Law, Decree, Circular, Article, Concept, Procedure, Form, Agency, Organization, Person
+   - Relationship types: 13 loại (contains, supersedes, amends, cites, defines, implements, related_to, applies_to, requires, conflicts_with, similar_to, differs_from)
+   - Tags system: status, content, method, actor tags
+   - Naming conventions cho files
+   - Frontmatter templates cho từng loại page
+   - Quality standards (min 500 chars, max 5000 chars)
+
+2. **Thư mục mới:**
+   - `wiki/entities/` - Thực thể (cơ quan, tổ chức, người)
+   - `wiki/comparisons/` - So sánh điều luật
+   - `wiki/queries/` - Kết quả truy vấn
+
+3. **Entity page:**
+   - `entities/co-quan-bo-ke-hoach-dau-tu.md` - Bộ Kế hoạch và Đầu tư (MPI)
+   - Vai trò: Cơ quan quản lý nhà nước về đấu thầu
+   - Thẩm quyền: Phê duyệt, xử lý, hướng dẫn
+   - Liên hệ: Website, hotline, email
+
+4. **Comparison page:**
+   - `comparisons/so-sanh-phuong-thuc.md` - So sánh 3 phương thức đấu thầu
+   - Bảng so sánh 12 tiêu chí
+   - Phân tích chi tiết từng phương thức
+   - 5 tình huống thực tế
+   - Quy trình phê duyệt
+   - Rủi ro pháp lý
+
+**Cập nhật:**
+- INDEX.md: Thêm sections Entities, Comparisons, Queries
+- Thống kê: 7 pages hoàn thành / 23 planned
+
+**Tác động:**
+- Cấu trúc wiki rõ ràng hơn với SCHEMA.md
+- Hỗ trợ queries và comparisons
+- Dễ mở rộng với entities (cơ quan, tổ chức)
+
+---
+
 ## 2026-04-27 (Update 2)
 
 ### Cập nhật theo Luật hợp nhất
